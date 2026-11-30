@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glint 지원</title>
+<style>
+  :root { --fg:#1c1c1e; --muted:#6e6e73; --bg:#ffffff; --accent:#2f6bff; --code:#f2f2f7; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#f2f2f7; --muted:#a1a1a6; --bg:#000000; --accent:#5b8cff; --code:#1c1c1e; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.7 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Hiragino Sans", sans-serif; }
+  main { max-width:680px; margin:0 auto; padding:40px 16px 64px; }
+  h1 { font-size:26px; margin:0 0 4px; }
+  h2 { font-size:18px; margin:32px 0 8px; }
+  hr { border:0; border-top:1px solid var(--muted); opacity:.3; margin:48px 0; }
+  pre { background:var(--code); padding:12px 14px; border-radius:10px; overflow-x:auto; font-size:14px; }
+  .muted { color:var(--muted); font-size:14px; }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<main>
+<p class="muted"><a href="#ko">한국어</a> · <a href="#en">English</a></p>
+
+<section id="ko" lang="ko">
+<h1>Glint 지원</h1>
+<p class="muted">Glint 앱 고객 지원 페이지</p>
+
+<h2>문의하기</h2>
+<p>사용 중 궁금한 점이나 문제가 있으면 메일로 알려 주세요.<br>
+<a href="mailto:snowball1782@gmail.com">snowball1782@gmail.com</a></p>
+
+<h2>자주 묻는 질문</h2>
+<p><b>프로젝트 탭이 비어 있어요.</b><br>
+프로젝트 기능은 맥이 있어야 쓸 수 있어요. 같은 iCloud 계정으로 로그인한 맥의 Claude Code에서 아래 두 줄을 실행하세요. Claude가 다음에 답하면 프로젝트가 나타나요.</p>
+<pre>/plugin marketplace add snowball-app1782/glint-tracker
+/plugin install glint-tracker@glint</pre>
+<p><b>Pro를 샀는데 다른 기기에서 적용이 안 돼요.</b><br>
+프로젝트 탭 → <b>Glint Pro 잠금 해제</b> → <b>구매 복원</b>을 눌러 주세요. 같은 Apple ID라면 아이폰과 맥 모두 추가 결제 없이 적용돼요.</p>
+<p><b>아이폰과 맥의 할 일이 다르게 보여요.</b><br>
+두 기기가 같은 iCloud 계정으로 로그인돼 있고 iCloud가 켜져 있는지 확인해 주세요. 아이폰에서 바꾼 내용은 맥에 반영되기까지 1~2분 걸릴 수 있어요.</p>
+
+<h2>개인정보</h2>
+<p><a href="privacy.html">개인정보처리방침</a></p>
+</section>
+
+<hr>
+
+<section id="en" lang="en">
+<h1>Glint Support</h1>
+
+<h2>Contact</h2>
+<p>Questions or problems? Email us.<br>
+<a href="mailto:snowball1782@gmail.com">snowball1782@gmail.com</a></p>
+
+<h2>FAQ</h2>
+<p><b>The Projects tab is empty.</b><br>
+Projects require a Mac. In Claude Code on a Mac signed in to the same iCloud account, run the two lines below. Projects appear after Claude's next reply.</p>
+<pre>/plugin marketplace add snowball-app1782/glint-tracker
+/plugin install glint-tracker@glint</pre>
+<p><b>I bought Pro but it isn't unlocked on another device.</b><br>
+Go to Projects → <b>Unlock Glint Pro</b> → <b>Restore Purchases</b>. With the same Apple ID, it unlocks on both iPhone and Mac at no extra cost.</p>
+<p><b>My tasks look different on iPhone and Mac.</b><br>
+Make sure both devices are signed in to the same iCloud account with iCloud turned on. Changes from iPhone can take a minute or two to reach the Mac.</p>
+
+<h2>Privacy</h2>
+<p><a href="privacy.html">Privacy Policy</a></p>
+</section>
+</main>
+</body>
+</html>

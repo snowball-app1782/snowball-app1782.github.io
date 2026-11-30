@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glint 개인정보처리방침</title>
+<style>
+  :root { --fg:#1c1c1e; --muted:#6e6e73; --bg:#ffffff; --accent:#2f6bff; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#f2f2f7; --muted:#a1a1a6; --bg:#000000; --accent:#5b8cff; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.7 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Hiragino Sans", sans-serif; }
+  main { max-width:680px; margin:0 auto; padding:40px 16px 64px; }
+  h1 { font-size:26px; margin:0 0 4px; }
+  h2 { font-size:18px; margin:32px 0 8px; }
+  hr { border:0; border-top:1px solid var(--muted); opacity:.3; margin:48px 0; }
+  .muted { color:var(--muted); font-size:14px; }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<main>
+<p class="muted"><a href="#ko">한국어</a> · <a href="#en">English</a></p>
+
+<section id="ko" lang="ko">
+<h1>Glint 개인정보처리방침</h1>
+<p class="muted">시행일: 2026년 12월 1일</p>
+
+<p>Glint(이하 "앱")는 개인정보를 수집하지 않습니다. 회원가입이 없고, 개발자가 운영하는 서버도 없습니다.</p>
+
+<h2>1. 수집하는 개인정보</h2>
+<p>앱은 어떠한 개인정보도 개발자에게 전송하지 않습니다. 광고·분석·추적 도구를 사용하지 않습니다.</p>
+
+<h2>2. 할 일 데이터의 저장 위치</h2>
+<ul>
+  <li>사용자가 입력한 할 일과 완료 기록은 <b>사용자의 기기</b>에 저장됩니다.</li>
+  <li>iCloud를 사용하는 경우 같은 데이터가 <b>사용자 본인의 iCloud 계정(Apple CloudKit 개인 데이터베이스)</b>에 동기화되어 아이폰과 맥에서 함께 보입니다. 이 데이터는 Apple의 <a href="https://www.apple.com/kr/legal/privacy/">개인정보 처리방침</a>에 따라 보호되며, 개발자는 접근할 수 없습니다.</li>
+</ul>
+
+<h2>3. 프로젝트 기능 (Glint Pro)</h2>
+<p>프로젝트 기능은 사용자의 맥에서 실행되는 Claude Code용 Glint 플러그인이 프로젝트 이름과 진행 상태를 담은 작은 파일을 <b>사용자 본인의 iCloud Drive</b>(Glint 앱 전용 폴더)에 저장하고, 앱이 그 파일을 읽는 방식입니다. 이 파일은 외부 서버로 전송되지 않으며 개발자는 볼 수 없습니다. 플러그인의 동작은 <a href="https://github.com/snowball-app1782/glint-tracker">공개 소스 코드</a>에서 확인할 수 있습니다.</p>
+
+<h2>4. 결제</h2>
+<p>Glint Pro 결제는 Apple App Store를 통해 처리됩니다. 개발자는 결제 수단이나 카드 정보를 받지 않으며, Apple이 제공하는 구매 여부 정보만 기기에서 확인합니다.</p>
+
+<h2>5. 제3자 제공</h2>
+<p>개발자는 사용자의 정보를 보유하지 않으므로 제3자에게 제공하지 않습니다.</p>
+
+<h2>6. 데이터 삭제</h2>
+<p>앱에서 할 일을 삭제하거나 앱을 삭제하면 기기의 데이터가 지워집니다. iCloud에 동기화된 데이터는 iPhone의 <b>설정 → [사용자 이름] → iCloud → 저장 공간 관리</b>에서 Glint 데이터를 삭제할 수 있습니다.</p>
+
+<h2>7. 아동의 개인정보</h2>
+<p>앱은 개인정보를 수집하지 않으므로 아동의 개인정보도 수집하지 않습니다.</p>
+
+<h2>8. 방침의 변경</h2>
+<p>이 방침이 바뀌면 이 페이지에 시행일과 함께 공지합니다.</p>
+
+<h2>9. 문의</h2>
+<p>개인정보 관련 문의: <a href="mailto:snowball1782@gmail.com">snowball1782@gmail.com</a></p>
+</section>
+
+<hr>
+
+<section id="en" lang="en">
+<h1>Glint Privacy Policy</h1>
+<p class="muted">Effective: December 1, 2026</p>
+
+<p>Glint ("the app") does not collect personal data. There is no account and no server run by the developer.</p>
+
+<h2>1. Data we collect</h2>
+<p>None. The app sends no personal data to the developer and uses no ads, analytics or tracking.</p>
+
+<h2>2. Where your tasks are stored</h2>
+<ul>
+  <li>Your tasks and history are stored <b>on your device</b>.</li>
+  <li>If you use iCloud, the same data syncs to <b>your own iCloud account (Apple CloudKit private database)</b> so it appears on your iPhone and Mac. It is protected by Apple's <a href="https://www.apple.com/legal/privacy/">privacy policy</a>, and the developer cannot access it.</li>
+</ul>
+
+<h2>3. Projects (Glint Pro)</h2>
+<p>For Projects, the Glint plugin for Claude Code on your Mac saves a small file with each project's name and progress to <b>your own iCloud Drive</b> (Glint's app folder), and the app reads it. These files are never sent to any server, and the developer cannot see them. The plugin is <a href="https://github.com/snowball-app1782/glint-tracker">open source</a>.</p>
+
+<h2>4. Purchases</h2>
+<p>Glint Pro is purchased through the Apple App Store. The developer never receives payment information; the app only checks with Apple whether you own Pro.</p>
+
+<h2>5. Sharing with third parties</h2>
+<p>The developer holds no user data, so none is shared.</p>
+
+<h2>6. Deleting your data</h2>
+<p>Deleting tasks or the app removes data from your device. To delete synced data, go to <b>Settings → [your name] → iCloud → Manage Storage</b> on your iPhone and delete Glint's data.</p>
+
+<h2>7. Children</h2>
+<p>The app collects no personal data, including from children.</p>
+
+<h2>8. Changes</h2>
+<p>If this policy changes, we will post the update on this page with a new effective date.</p>
+
+<h2>9. Contact</h2>
+<p><a href="mailto:snowball1782@gmail.com">snowball1782@gmail.com</a></p>
+</section>
+
+<p class="muted"><a href="./">← Glint 지원 / Support</a></p>
+</main>
+</body>
+</html>
